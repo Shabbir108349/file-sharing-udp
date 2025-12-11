@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>File Uploader</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" th:href="@{style.css}">
+</head>
+
+<body>
+<div class="container">
+    <h2>please give me a file</h2>
+    <input type="file" id="fileUploader">
+
+
+    <!-- New input box added here -->
+    <input type="text" id="username" placeholder="Enter your name" />
+    <h3 style="display:none;" id="user">username</h3>
+    <!-- Progress bar -->
+    <div class="hero">
+        <div>
+            <h4 id="totalChunks"style="display:none;"></h4>
+        </div>
+        <div>
+            <h4 id="chunkIndex" style="display:none;"></h4>
+        </div>
+    </div>
+    <div class="buttons">
+        <button id="connect">Connect</button>
+        <button id="disconnect" style="display:none;">Disconnect</button>
+        <button id="send">Send</button>
+    </div>
+</div>
+
+
+<!--<script src="script.js"></script>-->
+<script th:src="@{script.js}"></script>
+</body>
+
+</html>
